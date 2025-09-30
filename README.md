@@ -1,42 +1,56 @@
-# ✅ Team To-Do
+# ✅ EXAM-FINAL-MARTES-30
 
-Aplicación web colaborativa donde dos o más usuarios pueden **crear, buscar, marcar, editar y eliminar tareas**.  
-Incluye un sistema de **login con usuario y contraseña** (simulado con `localStorage`) y persistencia de tareas con **JSON Server**.
-
----
-
-## 🎯 Objetivo del proyecto
-
-Desarrollar una aplicación web colaborativa de lista de tareas (**Team To-Do**) que permita a los usuarios registrarse, iniciar sesión y gestionar tareas en equipo.  
-El sistema debe garantizar que solo los usuarios autenticados puedan crear, editar o eliminar tareas, además de ofrecer funcionalidades de búsqueda, filtrado y control de estados.  
-Con este proyecto se busca aplicar conceptos de **React, manejo de estado, rutas protegidas, persistencia de datos (JSON Server) y uso de estilos con Tailwind CSS**.
-
-
-## 🚀 Tecnologías utilizadas
-- [React](https://react.dev/) + [Vite](https://vitejs.dev/)  
-- [Tailwind CSS](https://tailwindcss.com/)  
-- [Axios](https://axios-http.com/)  
-- [JSON Server](https://github.com/typicode/json-server) (para simular backend)  
-- [React Router DOM](https://reactrouter.com/)  
-- [React Toastify](https://fkhadra.github.io/react-toastify/introduction) (notificaciones)  
+Aplicación de **gestión de tareas** desarrollada como proyecto final.  
+Permite a **dos usuarios** iniciar sesión, crear, editar, completar, eliminar y buscar tareas, con persistencia en el navegador mediante **LocalStorage**.  
 
 ---
 
-## 📂 Estructura
-- src/components: componentes reutilizables
-- src/context: contexto de autenticación
-- src/pages: vistas principales
-- src/hooks: hooks personalizados
-- src/api: capa de llamadas a la API
+## 🌟 Características principales
 
-## 🔧 Instalación
-```bash
-npm install
-npm run dev        # iniciar frontend
-npm run server     # iniciar json-server en puerto 4000
+- 🔑 Inicio de sesión sencillo por nombre (persistente en LocalStorage).  
+- 📝 Crear tareas con autor y contenido.  
+- ✏️ Editar tareas existentes.  
+- ✅ Marcar tareas como completadas.  
+- ❌ Eliminar tareas fácilmente.  
+- 🔍 Buscar tareas por **autor** o **contenido**.  
+- 💾 Persistencia local: las tareas no se pierden al recargar la página.  
+- 🧪 Pruebas unitarias con **Vitest** y **@testing-library/react**.  
+
+---
+
+## 🛠️ Tecnologías usadas
+
+- ⚛️ **React** (con Vite)  
+- 🎨 **Tailwind CSS** (estilos rápidos y modernos)  
+- 💾 **LocalStorage** (persistencia en el navegador)  
+- 🧪 **Vitest** + **@testing-library/react** (pruebas)  
+
+---
 
 
-## 👥 Autores
+---
 
-Jose David Leon Ruiz
-Angie Julieth Coronado 
+## 🚀 Cómo ejecutar el proyecto localmente
+
+1. **Clona el repositorio:**
+
+   ```bash
+   git clone https://github.com/ashmichi1/EXAM-FINAL-MARTES-30.git
+   cd EXAM-FINAL-MARTES-30
+2. **Instala las dependencias:**
+
+   ```bash
+   npm install
+
+   npm install react react-dom react-router-dom axios react-toastify
+
+ npm install -D vite tailwindcss postcss autoprefixer eslint prettier eslint-plugin-react eslint-config-prettier
+
+npm install -D json-server
+
+
+ 3.**Inicia el servidor de desarrollo**   
+npm run dev
+
+npm run server
+

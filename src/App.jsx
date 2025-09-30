@@ -7,28 +7,37 @@ import PrivateRoute from "./components/PrivateRoute";
 
 function App() {
   return (
-    <>
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <PrivateRoute>
-              <Home />
-            </PrivateRoute>
-          }
-        />
-        <Route path="/login" element={<Login />} />
-        <Route
-          path="/users"
-          element={
-            <PrivateRoute>
-              <Users />
-            </PrivateRoute>
-          }
-        />
-      </Routes>
-      <ToastContainer position="top-right" />
-    </>
+    <div className="min-h-screen bg-light text-dark">
+      {/* Contenedor principal */}
+      <div className="max-w-5xl mx-auto px-4 py-6">
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <PrivateRoute>
+                <Home />
+              </PrivateRoute>
+            }
+          />
+          <Route path="/login" element={<Login />} />
+          <Route
+            path="/users"
+            element={
+              <PrivateRoute>
+                <Users />
+              </PrivateRoute>
+            }
+          />
+        </Routes>
+      </div>
+
+      {/* Notificaciones */}
+      <ToastContainer
+        position="top-right"
+        toastClassName="bg-primary text-white rounded-lg shadow-lg"
+        bodyClassName="text-sm"
+      />
+    </div>
   );
 }
 

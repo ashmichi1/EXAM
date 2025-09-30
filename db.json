@@ -1,9 +1,23 @@
 {
   "tasks": [
     {
-      "id": "a050",
+      "id": "f81f",
+      "author": "Jehimy",
+      "text": "Comprar comida",
+      "completed": true,
+      "editor": "Ashly"
+    },
+    {
+      "id": "bf47",
       "author": "Ashly",
-      "text": "EXAMEN MARTES",
+      "text": "Comida",
+      "completed": true,
+      "editor": null
+    },
+    {
+      "id": "ed5a",
+      "author": "Ashly",
+      "text": "Pasar el examen",
       "completed": false,
       "editor": null
     }

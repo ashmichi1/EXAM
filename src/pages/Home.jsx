@@ -94,14 +94,15 @@ export default function Home() {
 
   return (
     <div className="min-h-screen p-6 max-w-4xl mx-auto">
+      {/* HEADER */}
       <header className="flex items-center justify-between mb-6">
-        <h1 className="text-2xl font-bold">Team To-Do</h1>
+        <h1 className="text-3xl font-bold text-primary">Team To-Do</h1>
         {user && (
           <div className="flex gap-3 items-center">
-            <span>👤 {user.name}</span>
+            <span className="text-gray-700 font-medium">👤 {user.name}</span>
             <button
               onClick={logout}
-              className="px-3 py-1 border rounded text-sm"
+              className="px-4 py-1.5 bg-danger text-white rounded-lg text-sm font-semibold hover:bg-red-600 transition"
             >
               Logout
             </button>
@@ -109,7 +110,9 @@ export default function Home() {
         )}
       </header>
 
-      <main className="bg-white p-6 rounded shadow">
+      {/* MAIN */}
+      <main className="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+        {/* Barra de búsqueda */}
         <SearchBar
           query={query}
           setQuery={setQuery}
@@ -117,12 +120,14 @@ export default function Home() {
           setFilter={setFilter}
         />
 
+        {/* Formulario */}
         <div className="my-4">
           <TodoForm onAdd={handleAdd} />
         </div>
 
+        {/* Lista de tareas */}
         {loading ? (
-          <div className="text-center p-6">Cargando tareas...</div>
+          <div className="text-center p-6 text-info">Cargando tareas...</div>
         ) : filtered.length === 0 ? (
           <div className="text-center p-6 text-gray-500">
             No se encontraron tareas.
